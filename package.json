@@ -1,0 +1,11 @@
+{
+  "name": "shopfacil-unit-tests",
+  "version": "1.0.0",
+  "description": "Pruebas unitarias para ShopFácil",
+  "scripts": {
+    "test": "jest --verbose"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
